@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>健康生活館｜食用油與保健產品</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+    }
+    header {
+      background-color: #8BC34A;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #eee;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+    }
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-olive-oil');
+      background-size: cover;
+      height: 300px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .product {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin: 10px;
+      padding: 15px;
+      width: 250px;
+      text-align: center;
+      background-color: #fff;
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      margin: 5px 0;
+    }
+    .buy-btn {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #eee;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>健康生活館</h1>
+  <p>天然食用油與優質保健產品</p>
+</header>
+
+<nav>
+  <a href="#">首頁</a>
+  <a href="#">商品分類</a>
+  <a href="#">關於我們</a>
+  <a href="#">聯絡方式</a>
+</nav>
+
+<div class="hero">
+  健康從油開始 🌿
+</div>
+
+<section class="products">
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-olive-oil-bottle" alt="橄欖油">
+    <h3>冷壓橄欖油 500ml</h3>
+    <p>NT$320</p>
+    <button class="buy-btn">加入購物車</button>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-supplements" alt="魚油膠囊">
+    <h3>深海魚油膠囊 60粒</h3>
+    <p>NT$580</p>
+    <button class="buy-btn">加入購物車</button>
+  </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-avocado-oil" alt="酪梨油">
+    <h3>酪梨油 250ml</h3>
+    <p>NT$260</p>
+    <button class="buy-btn">加入購物車</button>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 健康生活館｜竹北市｜聯絡信箱：info@healthstore.tw
+</footer>
+
+</body>
+</html>
